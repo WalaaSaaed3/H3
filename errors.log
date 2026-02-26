@@ -1,0 +1,4 @@
+[2026-02-26 17:44:06] INVALID LINE: "Duplicate Book:Noor:1111111111111:2" - DuplicateISBNException: ISBN already exists
+[2026-02-26 17:45:01] INVALID LINE: "Missing Info:Walaa:1234567890123" - MalformedBookEntryException: Invalid add format
+[2026-02-26 17:45:15] INVALID LINE: "Wrong ISBN:A:12345:10" - InvalidISBNException: ISBN must be exactly 13 digits
+[2026-02-26 17:50:08] INVALID LINE: "Java Second:Walaa:1111111111111:5" - DuplicateISBNException: ISBN already exists
